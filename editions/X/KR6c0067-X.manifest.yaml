@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6c0067/X/v1
+canonical_location: https://kanripo.org/bkk/KR6c0067/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛經破空論
+  identifiers:
+    krp: KR6c0067
+    cbeta: X25n0479
+    cbeta_old_id: X25n0479
+    authorityid: CA0001703
+    json_key: X0479
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X25/X25n0479.xml
+    old_id: X25n0479
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0067_000-X.yaml, hash: 'sha256:082f0a85d9c383ae5cacfba61291c7bb6a87ce9d0473eca24e773fa3bbc2e4d5'}
+  - {seq: 1, filename: KR6c0067_001-X.yaml, hash: 'sha256:f4db1867282f7e7f49aa652556e6c580e51a407d6a86fc2f87d75e3a8da82f09'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0067_000-X.markers.yaml, hash: 'sha256:36038c98a777578672dfbd290c8f9d97787b05e18d6d51fe77ee4aa955d3f493'}
+  - {seq: 1, role: markers, filename: assets/KR6c0067_001-X.markers.yaml, hash: 'sha256:4059b64c71324936eeb4bc81107c5e2dd8a3774a44928ac567bfa69132e1e645'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0067_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 19632
+  label: 金剛般若波羅蜜經破空論
+  type: juan
+  level: 1
+hash: sha256:891687e902ea10e28a16c0808a25fb33ef42fe880abdae615ccf06f7637d6d8e
