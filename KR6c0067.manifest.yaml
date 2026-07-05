@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0067_000.yaml, hash: 'sha256:082f0a85d9c383ae5cacfba61291c7bb6a87ce9d0473eca24e773fa3bbc2e4d5'}
-  - {seq: 1, filename: KR6c0067_001.yaml, hash: 'sha256:834f6cbf307143f23b657bdfacb2b95f43a3fdfe6d78b1753ac0dd10000c3834'}
+  - {seq: 1, filename: KR6c0067_001.yaml, hash: 'sha256:f4db1867282f7e7f49aa652556e6c580e51a407d6a86fc2f87d75e3a8da82f09'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6c0067_001.markers.yaml, hash: 'sha256:4eefed94aaf6f426575149ee1a6c46b3b0d88268fe18667feea93d3eb4cef861'}
+  - {seq: 0, role: markers, filename: assets/KR6c0067_000.markers.yaml, hash: 'sha256:7e064f761494af09e479c5e34ddd0da945e09bde68ecba4c9596055dcd97e442'}
+  - {seq: 1, role: markers, filename: assets/KR6c0067_001.markers.yaml, hash: 'sha256:2a50f688475eab15d0255a5b944d30632e2392821e36d71c175777859176fc84'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 金剛般若波羅蜜經破空論
   type: juan
   level: 1
-hash: sha256:b69a58280d0ccd2be667d1d3ca21bf66348563935faabe969c2f790472b17df6
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b86fa8db2bc2be22d238fe086d8b6d05522278ee259c6a8ee0ca2a444c5170f6
