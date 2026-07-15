@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6c0067/v1
 canonical_location: https://kanripo.org/bkk/KR6c0067/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 金剛經破空論
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6c0067_000.yaml, hash: 'sha256:082f0a85d9c383ae5cacfba61291c7bb6a87ce9d0473eca24e773fa3bbc2e4d5'}
-  - {seq: 1, filename: KR6c0067_001.yaml, hash: 'sha256:f4db1867282f7e7f49aa652556e6c580e51a407d6a86fc2f87d75e3a8da82f09'}
+  - {seq: 1, filename: KR6c0067_001.yaml, hash: 'sha256:4ee8acc7c5553ac1b4f24fd3b93a2e3caba21c9ba98439786d9358e93bb1ea76'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6c0067_000.markers.yaml, hash: 'sha256:7e064f761494af09e479c5e34ddd0da945e09bde68ecba4c9596055dcd97e442'}
-  - {seq: 1, role: markers, filename: assets/KR6c0067_001.markers.yaml, hash: 'sha256:2a50f688475eab15d0255a5b944d30632e2392821e36d71c175777859176fc84'}
+  - {seq: 1, role: markers, filename: assets/KR6c0067_001.markers.yaml, hash: 'sha256:54bab9f0bf574b21ac1fc14f797361a30748c6dda560c0e71fc69a11aa37e768'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 金剛般若波羅蜜經破空論
   type: juan
   level: 1
-hash: sha256:b86fa8db2bc2be22d238fe086d8b6d05522278ee259c6a8ee0ca2a444c5170f6
+hash: sha256:46e9f67bb233283ab02ef213d76f212004a0812800b97448adf379cbdf6be528
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
